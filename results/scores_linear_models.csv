@@ -1,0 +1,25 @@
+target,method,test,task,R2,nRMSE_percent,within_factor_2,rank_correlation,hit_rate,false_alarm_rate
+overflow,"Linear, settings only",next,1,-0.89942,77.014,0.53363,0.53407,1,1
+overflow,"Linear, settings and storm",next,1,-7.2701,160.7,0.045179,,0.57143,0.57143
+overflow,"Linear, settings only",next,2,-0.45356,105.29,0.39715,0.35029,1,1
+overflow,"Linear, settings and storm",next,2,0.060236,84.663,0.45318,0.36191,1,1
+overflow,"Linear, settings only",next,3,-0.40514,88.42,0.55168,0.40031,1,1
+overflow,"Linear, settings and storm",next,3,0.18592,67.301,0.64671,0.40237,1,1
+overflow,"Linear, settings only",next,4,-0.39966,94.571,0.45726,0.35362,1,1
+overflow,"Linear, settings and storm",next,4,0.25284,69.097,0.62884,0.35003,1,1
+untreated,"Linear, settings only",next,1,-1.7926,102.25,0.4222,0.65881,1,1
+untreated,"Linear, settings and storm",next,1,-17.632,264.12,0.01811,,0.57143,0.57143
+untreated,"Linear, settings only",next,2,-0.82851,116.79,0.33746,0.62595,1,1
+untreated,"Linear, settings and storm",next,2,-1.6227,139.88,0.38888,0.62809,1,0.91071
+untreated,"Linear, settings only",next,3,-1.772,114.02,0.48561,0.61921,1,1
+untreated,"Linear, settings and storm",next,3,-1.5531,109.42,0.48,0.61895,1,0.99821
+untreated,"Linear, settings only",next,4,-1.3013,113.28,0.40147,0.63097,1,1
+untreated,"Linear, settings and storm",next,4,-1.2815,112.79,0.46419,0.63064,1,0.99038
+flooding,"Linear, settings only",next,1,-0.215,237.57,0.23227,0.77512,0,0
+flooding,"Linear, settings and storm",next,1,-61.302,1701.2,0.096858,,0.56596,0.58951
+flooding,"Linear, settings only",next,2,-0.082984,309.41,0.1556,0.90848,0.42084,0.2971
+flooding,"Linear, settings and storm",next,2,-14.764,1180.4,0.19813,0.89387,0.81663,0.47428
+flooding,"Linear, settings only",next,3,-0.065681,272.22,0.15314,0.89874,0.85084,0.73825
+flooding,"Linear, settings and storm",next,3,-2.9592,524.7,0.29266,0.90123,0.87906,0.57336
+flooding,"Linear, settings only",next,4,-0.013363,299.92,0.14841,0.90535,0.93185,0.90812
+flooding,"Linear, settings and storm",next,4,-0.14605,318.95,0.39481,0.90828,0.89896,0.41441
