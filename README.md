@@ -24,7 +24,7 @@ The SWMM model itself and the trained networks are not included. The networks ca
 
 ## How to run it
 
-Python 3.9 or newer is needed.
+Python 3.11, 3.12 or 3.13 is needed. The scripts were tested with Python 3.13 and the package versions in `requirements.txt`.
 
 ```
 pip install -r requirements.txt
