@@ -70,7 +70,7 @@ CL stands for continual learning. The paper trains all six methods for total ove
 4. **After** each task, it is tested again on the baseline storms (`baseline`) and on three storms of the task that were kept out of the training (`held-out`).
 5. At the end, it is tested on 758 candidate storms that hardly flood or do not flood at all (`nonflooding`).
 
-All versions of one storm are always in the same part (training, validation or test).
+All versions of one future storm are always in the same part (training, validation or test). The runs of the baseline storms are split at random.
 
 ## Code files
 
